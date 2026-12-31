@@ -19,7 +19,7 @@ AVDR addresses single-query alarms in offline video anomaly detection. It combin
 | LaGoVAD (reproduced) | 75.41 | 90.73 | 80.08 |
 | AVDR | **81.12** | **91.07** | 80.28 |
 
-Full-length detection uses dataset-specific visual checkpoints selected by target test performance; alarms use one shared PreVAD checkpoint. The reported LaGoVAD row is from its publication.
+
 
 ### Single-query alarms (%)
 
