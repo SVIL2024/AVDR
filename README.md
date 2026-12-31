@@ -69,7 +69,7 @@ Obtain data from the original providers under their access and usage conditions.
 | CLIP ViT-B/16 | [OpenAI CLIP](https://github.com/openai/CLIP) |
 | CLAP | [LAION CLAP](https://huggingface.co/laion/clap-htsat-unfused) |
 
-No third-party videos, audio recordings, video frames, pre-extracted visual/audio feature arrays or third-party weights are distributed in this repository. Clone LaGoVAD next to AVDR and download its original features and test annotations. The audio extraction script uses the original videos locally.
+This repository does not redistribute raw dataset videos, audio recordings, standalone video frames, pre-extracted visual/audio feature arrays, or third-party pretrained weights. The framework figure includes illustrative video thumbnails. Clone LaGoVAD next to AVDR and download its original features and test annotations. The audio extraction script uses the original videos locally.
 
 ## Reproduction
 
