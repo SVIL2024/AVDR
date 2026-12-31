@@ -1,0 +1,12 @@
+# Observed on the successful Windows GPU validation (Python 3.11.18).
+# Install the matching PyTorch and torchvision build separately first:
+# torch 2.6.0+cu118, torchvision 0.21.0+cu118.
+numpy==1.26.4
+pandas==2.2.3
+scikit-learn==1.5.2
+transformers==4.43.3
+lightning==2.3.3
+torchmetrics==1.4.0.post0
+safetensors==0.8.0
+scipy>=1.10
+tqdm>=4.65

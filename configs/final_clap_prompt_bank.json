@@ -1,0 +1,19 @@
+{
+  "prompts": {
+    "anomalous": [
+      "The sound of a sudden crash with a hard impact.",
+      "A loud explosive bang followed by confusion.",
+      "The sound of an aggressive fight with shouts and impacts.",
+      "The sounds of an emergency with shouting and distress."
+    ],
+    "normal": [
+      "Ordinary indoor background sounds and calm conversation.",
+      "Ordinary street ambience with steady traffic.",
+      "Everyday footsteps and quiet room tone.",
+      "Routine outdoor background sounds on a calm day."
+    ]
+  },
+  "score": "dot(unit_norm_audio, unit_norm_anomalous_prototype - unit_norm_normal_prototype)",
+  "repo": "laion/clap-htsat-unfused",
+  "revision": "8fa0f1c6d0433df6e97c127f64b2a1d6c0dcda8a"
+}

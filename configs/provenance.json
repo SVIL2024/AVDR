@@ -1,0 +1,18 @@
+{
+  "original_scalar_weights": "5537c72caf10707f2b3943852dbeaa8efe7729e6db4c63e0c3ad6ef9d34b85cb",
+  "original_scalar_thresholds": "bb8755531a8daf0d02983951f79adf8a7d972e5a70310b546524d9e5841b7a16",
+  "final_thresholds": "4da3a946aaebd85a97cb17f2940a3fff06d03fede89067dbb4bec6d9ee5f5e2e",
+  "source_split": {
+    "design": {
+      "groups": 720,
+      "videos": 720,
+      "group_sha256": "748c5504789fe507f72f2590685284988b900675e0ba2fc86023998fbf7ac4cf"
+    },
+    "calibration": {
+      "groups": 389,
+      "videos": 390,
+      "group_sha256": "15c98b75e9bfa412604b4d2a925a3e7add568d23caadf1f05eb5ff413f5f157f"
+    }
+  },
+  "projected_clip_sha256": "5806e77cd80f8b59890b7e101eabd078d9fb84e6937f9e85e4ecb61988df416f"
+}

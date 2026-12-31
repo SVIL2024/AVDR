@@ -1,0 +1,1184 @@
+{
+  "scale": {
+    "scalar": [
+      0.006811259486113544,
+      0.9859701834547798
+    ],
+    "S": [
+      0.050685226337320706,
+      0.8715745007356489
+    ]
+  },
+  "budgets": {
+    "1/1": {
+      "strong_scalar": {
+        "head": "scalar",
+        "scheme": "sum",
+        "beta": 0.25,
+        "threshold": 1.8439841848524225
+      },
+      "loose_joint": {
+        "head": "scalar",
+        "scheme": "loose_joint",
+        "dn": 0.6013001513231373,
+        "sx": 1.4615825675460834
+      },
+      "window_dual": {
+        "config": {
+          "family": "window_and",
+          "radius": 2,
+          "eta": 0.0
+        },
+        "dn": 0.6013001513231373,
+        "sx": 1.4615825675460834
+      },
+      "window_guided": {
+        "config": {
+          "family": "window_and_guided",
+          "radius": 2,
+          "eta": 0.25
+        },
+        "dn": 0.6013001513231373,
+        "sx": 1.4615825675460834
+      },
+      "guided_only": {
+        "config": {
+          "family": "guided",
+          "radius": 2,
+          "eta": 0.25
+        },
+        "dn": 0.6013001513231373,
+        "sx": 1.4615825675460834
+      },
+      "strong_temporal_scalar": {
+        "config": {
+          "family": "temporal_sum",
+          "radius": 0,
+          "eta": 4.0
+        },
+        "threshold": 5.363412759303118
+      },
+      "sum": {
+        "head": "scalar",
+        "scheme": "sum",
+        "beta": 0.25,
+        "threshold": 1.8439841848524225
+      },
+      "product": {
+        "head": "scalar",
+        "scheme": "product",
+        "beta": 0.25,
+        "threshold": 0.7680518625871593
+      },
+      "point_dual": {
+        "config": {
+          "family": "point_and",
+          "radius": 0,
+          "eta": 0.0
+        },
+        "dn": 0.6013001513231373,
+        "sx": 1.4615825675460834
+      },
+      "matched_temporal_scalar": {
+        "config": {
+          "family": "temporal_sum",
+          "radius": 2,
+          "eta": 0.25
+        },
+        "threshold": 1.8361210288872
+      }
+    },
+    "2/2": {
+      "strong_scalar": {
+        "head": "scalar",
+        "scheme": "sum",
+        "beta": 0.5,
+        "threshold": 1.9500166161378851
+      },
+      "loose_joint": {
+        "head": "scalar",
+        "scheme": "loose_joint",
+        "dn": 0.6013001513231373,
+        "sx": 1.3342567185671017
+      },
+      "window_dual": {
+        "config": {
+          "family": "window_and",
+          "radius": 2,
+          "eta": 0.0
+        },
+        "dn": 0.6013001513231373,
+        "sx": 1.3342567185671017
+      },
+      "window_guided": {
+        "config": {
+          "family": "window_and_guided",
+          "radius": 2,
+          "eta": 0.25
+        },
+        "dn": 0.6013001513231373,
+        "sx": 1.3342567185671017
+      },
+      "guided_only": {
+        "config": {
+          "family": "guided",
+          "radius": 2,
+          "eta": 0.25
+        },
+        "dn": 0.6013001513231373,
+        "sx": 1.3342567185671017
+      },
+      "strong_temporal_scalar": {
+        "config": {
+          "family": "temporal_sum",
+          "radius": 2,
+          "eta": 0.25
+        },
+        "threshold": 1.7067348815833685
+      },
+      "sum": {
+        "head": "scalar",
+        "scheme": "sum",
+        "beta": 0.5,
+        "threshold": 1.9500166161378851
+      },
+      "product": {
+        "head": "scalar",
+        "scheme": "product",
+        "beta": 0.25,
+        "threshold": 0.7498622183027526
+      },
+      "point_dual": {
+        "config": {
+          "family": "point_and",
+          "radius": 0,
+          "eta": 0.0
+        },
+        "dn": 0.6013001513231373,
+        "sx": 1.3342567185671017
+      },
+      "matched_temporal_scalar": {
+        "config": {
+          "family": "temporal_sum",
+          "radius": 2,
+          "eta": 0.25
+        },
+        "threshold": 1.7067348815833685
+      }
+    },
+    "3/3": {
+      "strong_scalar": {
+        "head": "scalar",
+        "scheme": "sum",
+        "beta": 0.25,
+        "threshold": 1.6118340537076472
+      },
+      "loose_joint": {
+        "head": "scalar",
+        "scheme": "loose_joint",
+        "dn": 0.6013001513231373,
+        "sx": 1.2433049119002153
+      },
+      "window_dual": {
+        "config": {
+          "family": "window_and",
+          "radius": 2,
+          "eta": 0.0
+        },
+        "dn": 0.6013001513231373,
+        "sx": 1.2433049119002153
+      },
+      "window_guided": {
+        "config": {
+          "family": "window_and_guided",
+          "radius": 2,
+          "eta": 0.25
+        },
+        "dn": 0.6013001513231373,
+        "sx": 1.2433049119002153
+      },
+      "guided_only": {
+        "config": {
+          "family": "guided",
+          "radius": 2,
+          "eta": 0.25
+        },
+        "dn": 0.6013001513231373,
+        "sx": 1.2433049119002153
+      },
+      "strong_temporal_scalar": {
+        "config": {
+          "family": "temporal_sum",
+          "radius": 8,
+          "eta": 0.5
+        },
+        "threshold": 1.8437972136094536
+      },
+      "sum": {
+        "head": "scalar",
+        "scheme": "sum",
+        "beta": 0.25,
+        "threshold": 1.6118340537076472
+      },
+      "product": {
+        "head": "scalar",
+        "scheme": "product",
+        "beta": 0.5,
+        "threshold": 0.6736228832167557
+      },
+      "point_dual": {
+        "config": {
+          "family": "point_and",
+          "radius": 0,
+          "eta": 0.0
+        },
+        "dn": 0.6013001513231373,
+        "sx": 1.2433049119002153
+      },
+      "matched_temporal_scalar": {
+        "config": {
+          "family": "temporal_sum",
+          "radius": 2,
+          "eta": 0.25
+        },
+        "threshold": 1.609445289606753
+      }
+    },
+    "4/4": {
+      "strong_scalar": {
+        "head": "scalar",
+        "scheme": "product",
+        "beta": 0.5,
+        "threshold": 0.6660155494280807
+      },
+      "loose_joint": {
+        "head": "scalar",
+        "scheme": "loose_joint",
+        "dn": 0.6013001513231373,
+        "sx": 1.1718138745002824
+      },
+      "window_dual": {
+        "config": {
+          "family": "window_and",
+          "radius": 2,
+          "eta": 0.0
+        },
+        "dn": 0.6013001513231373,
+        "sx": 1.1696408854780767
+      },
+      "window_guided": {
+        "config": {
+          "family": "window_and_guided",
+          "radius": 2,
+          "eta": 2.0
+        },
+        "dn": 0.6013001513231373,
+        "sx": 1.1696408854780767
+      },
+      "guided_only": {
+        "config": {
+          "family": "guided",
+          "radius": 2,
+          "eta": 2.0
+        },
+        "dn": 0.6013001513231373,
+        "sx": 1.1718138745002824
+      },
+      "strong_temporal_scalar": {
+        "config": {
+          "family": "temporal_sum",
+          "radius": 2,
+          "eta": 1.0
+        },
+        "threshold": 2.237626419152196
+      },
+      "sum": {
+        "head": "scalar",
+        "scheme": "sum",
+        "beta": 0.25,
+        "threshold": 1.5240846236689825
+      },
+      "product": {
+        "head": "scalar",
+        "scheme": "product",
+        "beta": 0.5,
+        "threshold": 0.6660155494280807
+      },
+      "point_dual": {
+        "config": {
+          "family": "point_and",
+          "radius": 0,
+          "eta": 0.0
+        },
+        "dn": 0.6013001513231373,
+        "sx": 1.1696408854780767
+      },
+      "matched_temporal_scalar": {
+        "config": {
+          "family": "temporal_sum",
+          "radius": 2,
+          "eta": 2.0
+        },
+        "threshold": 3.218715694919188
+      }
+    },
+    "5/5": {
+      "strong_scalar": {
+        "head": "scalar",
+        "scheme": "product",
+        "beta": 0.25,
+        "threshold": 0.7166466840140826
+      },
+      "loose_joint": {
+        "head": "scalar",
+        "scheme": "loose_joint",
+        "dn": 0.6013001513231373,
+        "sx": 1.1314386644230083
+      },
+      "window_dual": {
+        "config": {
+          "family": "window_and",
+          "radius": 2,
+          "eta": 0.0
+        },
+        "dn": 0.6013001513231373,
+        "sx": 1.1314386644230083
+      },
+      "window_guided": {
+        "config": {
+          "family": "window_and_guided",
+          "radius": 2,
+          "eta": 2.0
+        },
+        "dn": 0.6013001513231373,
+        "sx": 1.1314386644230083
+      },
+      "guided_only": {
+        "config": {
+          "family": "guided",
+          "radius": 2,
+          "eta": 2.0
+        },
+        "dn": 0.6013001513231373,
+        "sx": 1.1314386644230083
+      },
+      "strong_temporal_scalar": {
+        "config": {
+          "family": "temporal_sum",
+          "radius": 4,
+          "eta": 0.25
+        },
+        "threshold": 1.505777528499158
+      },
+      "sum": {
+        "head": "scalar",
+        "scheme": "sum",
+        "beta": 0.25,
+        "threshold": 1.5115184084888151
+      },
+      "product": {
+        "head": "scalar",
+        "scheme": "product",
+        "beta": 0.25,
+        "threshold": 0.7166466840140826
+      },
+      "point_dual": {
+        "config": {
+          "family": "point_and",
+          "radius": 0,
+          "eta": 0.0
+        },
+        "dn": 0.6013001513231373,
+        "sx": 1.1293634793516016
+      },
+      "matched_temporal_scalar": {
+        "config": {
+          "family": "temporal_sum",
+          "radius": 2,
+          "eta": 2.0
+        },
+        "threshold": 3.205617270986435
+      }
+    },
+    "7.5/7.5": {
+      "strong_scalar": {
+        "head": "scalar",
+        "scheme": "sum",
+        "beta": 2.0,
+        "threshold": 3.1230205295397124
+      },
+      "loose_joint": {
+        "head": "scalar",
+        "scheme": "loose_joint",
+        "dn": 0.6013001513231373,
+        "sx": 1.0890120824126055
+      },
+      "window_dual": {
+        "config": {
+          "family": "window_and",
+          "radius": 4,
+          "eta": 0.0
+        },
+        "dn": 0.6013001513231373,
+        "sx": 1.0890120824126055
+      },
+      "window_guided": {
+        "config": {
+          "family": "window_and_guided",
+          "radius": 4,
+          "eta": 2.0
+        },
+        "dn": 0.6013001513231373,
+        "sx": 1.0890120824126055
+      },
+      "guided_only": {
+        "config": {
+          "family": "guided",
+          "radius": 4,
+          "eta": 2.0
+        },
+        "dn": 0.6013001513231373,
+        "sx": 1.0890120824126055
+      },
+      "strong_temporal_scalar": {
+        "config": {
+          "family": "temporal_sum",
+          "radius": 2,
+          "eta": 2.0
+        },
+        "threshold": 3.093093229491754
+      },
+      "sum": {
+        "head": "scalar",
+        "scheme": "sum",
+        "beta": 2.0,
+        "threshold": 3.1230205295397124
+      },
+      "product": {
+        "head": "scalar",
+        "scheme": "product",
+        "beta": 4.0,
+        "threshold": 0.2134200404488608
+      },
+      "point_dual": {
+        "config": {
+          "family": "point_and",
+          "radius": 0,
+          "eta": 0.0
+        },
+        "dn": 0.6013001513231373,
+        "sx": 1.0890120824126055
+      },
+      "matched_temporal_scalar": {
+        "config": {
+          "family": "temporal_sum",
+          "radius": 4,
+          "eta": 2.0
+        },
+        "threshold": 3.10073943473869
+      }
+    },
+    "10/10": {
+      "strong_scalar": {
+        "head": "scalar",
+        "scheme": "product",
+        "beta": 2.0,
+        "threshold": 0.3955140802212784
+      },
+      "loose_joint": {
+        "head": "scalar",
+        "scheme": "loose_joint",
+        "dn": 0.6013001513231373,
+        "sx": 1.02328305297655
+      },
+      "window_dual": {
+        "config": {
+          "family": "window_and",
+          "radius": 2,
+          "eta": 0.0
+        },
+        "dn": 0.6013001513231373,
+        "sx": 1.021964976613624
+      },
+      "window_guided": {
+        "config": {
+          "family": "window_and_guided",
+          "radius": 2,
+          "eta": 2.0
+        },
+        "dn": 0.6013001513231373,
+        "sx": 1.021964976613624
+      },
+      "guided_only": {
+        "config": {
+          "family": "guided",
+          "radius": 2,
+          "eta": 2.0
+        },
+        "dn": 0.6013001513231373,
+        "sx": 1.02328305297655
+      },
+      "strong_temporal_scalar": {
+        "config": {
+          "family": "temporal_sum",
+          "radius": 2,
+          "eta": 2.0
+        },
+        "threshold": 3.036209157803705
+      },
+      "sum": {
+        "head": "scalar",
+        "scheme": "sum",
+        "beta": 2.0,
+        "threshold": 3.0566582424646778
+      },
+      "product": {
+        "head": "scalar",
+        "scheme": "product",
+        "beta": 2.0,
+        "threshold": 0.3955140802212784
+      },
+      "point_dual": {
+        "config": {
+          "family": "point_and",
+          "radius": 0,
+          "eta": 0.0
+        },
+        "dn": 0.6013001513231373,
+        "sx": 1.021964976613624
+      },
+      "matched_temporal_scalar": {
+        "config": {
+          "family": "temporal_sum",
+          "radius": 2,
+          "eta": 2.0
+        },
+        "threshold": 3.036209157803705
+      }
+    },
+    "1/5": {
+      "strong_scalar": {
+        "head": "scalar",
+        "scheme": "sum",
+        "beta": 0.5,
+        "threshold": 1.7348712120018481
+      },
+      "loose_joint": {
+        "head": "scalar",
+        "scheme": "loose_joint",
+        "dn": 0.6013001513231373,
+        "sx": 1.1603338479541823
+      },
+      "window_dual": {
+        "config": {
+          "family": "window_and",
+          "radius": 2,
+          "eta": 0.0
+        },
+        "dn": 0.6013001513231373,
+        "sx": 1.1603338479541823
+      },
+      "window_guided": {
+        "config": {
+          "family": "window_and_guided",
+          "radius": 2,
+          "eta": 2.0
+        },
+        "dn": 0.6013001513231373,
+        "sx": 1.1603338479541823
+      },
+      "guided_only": {
+        "config": {
+          "family": "guided",
+          "radius": 2,
+          "eta": 2.0
+        },
+        "dn": 0.6013001513231373,
+        "sx": 1.1603338479541823
+      },
+      "strong_temporal_scalar": {
+        "config": {
+          "family": "temporal_sum",
+          "radius": 0,
+          "eta": 1.0
+        },
+        "threshold": 2.216166757024161
+      },
+      "sum": {
+        "head": "scalar",
+        "scheme": "sum",
+        "beta": 0.5,
+        "threshold": 1.7348712120018481
+      },
+      "product": {
+        "head": "scalar",
+        "scheme": "product",
+        "beta": 0.25,
+        "threshold": 0.7166466840140826
+      },
+      "point_dual": {
+        "config": {
+          "family": "point_and",
+          "radius": 0,
+          "eta": 0.0
+        },
+        "dn": 0.6013001513231373,
+        "sx": 1.1387751397499946
+      },
+      "matched_temporal_scalar": {
+        "config": {
+          "family": "temporal_sum",
+          "radius": 2,
+          "eta": 2.0
+        },
+        "threshold": 3.205617270986435
+      }
+    },
+    "5/1": {
+      "strong_scalar": {
+        "head": "scalar",
+        "scheme": "sum",
+        "beta": 0.25,
+        "threshold": 1.8439841848524225
+      },
+      "loose_joint": {
+        "head": "scalar",
+        "scheme": "loose_joint",
+        "dn": 0.6013001513231373,
+        "sx": 1.4615825675460834
+      },
+      "window_dual": {
+        "config": {
+          "family": "window_and",
+          "radius": 2,
+          "eta": 0.0
+        },
+        "dn": 0.6013001513231373,
+        "sx": 1.4615825675460834
+      },
+      "window_guided": {
+        "config": {
+          "family": "window_and_guided",
+          "radius": 2,
+          "eta": 0.25
+        },
+        "dn": 0.6013001513231373,
+        "sx": 1.4615825675460834
+      },
+      "guided_only": {
+        "config": {
+          "family": "guided",
+          "radius": 2,
+          "eta": 0.25
+        },
+        "dn": 0.6013001513231373,
+        "sx": 1.4615825675460834
+      },
+      "strong_temporal_scalar": {
+        "config": {
+          "family": "temporal_sum",
+          "radius": 0,
+          "eta": 4.0
+        },
+        "threshold": 5.363412759303118
+      },
+      "sum": {
+        "head": "scalar",
+        "scheme": "sum",
+        "beta": 0.25,
+        "threshold": 1.8439841848524225
+      },
+      "product": {
+        "head": "scalar",
+        "scheme": "product",
+        "beta": 0.25,
+        "threshold": 0.7680518625871593
+      },
+      "point_dual": {
+        "config": {
+          "family": "point_and",
+          "radius": 0,
+          "eta": 0.0
+        },
+        "dn": 0.6013001513231373,
+        "sx": 1.4615825675460834
+      },
+      "matched_temporal_scalar": {
+        "config": {
+          "family": "temporal_sum",
+          "radius": 2,
+          "eta": 0.25
+        },
+        "threshold": 1.8361210288872
+      }
+    },
+    "3/5": {
+      "strong_scalar": {
+        "head": "scalar",
+        "scheme": "product",
+        "beta": 0.25,
+        "threshold": 0.7166466840140826
+      },
+      "loose_joint": {
+        "head": "scalar",
+        "scheme": "loose_joint",
+        "dn": 0.6013001513231373,
+        "sx": 1.1314386644230083
+      },
+      "window_dual": {
+        "config": {
+          "family": "window_and",
+          "radius": 2,
+          "eta": 0.0
+        },
+        "dn": 0.6013001513231373,
+        "sx": 1.1314386644230083
+      },
+      "window_guided": {
+        "config": {
+          "family": "window_and_guided",
+          "radius": 2,
+          "eta": 2.0
+        },
+        "dn": 0.6013001513231373,
+        "sx": 1.1314386644230083
+      },
+      "guided_only": {
+        "config": {
+          "family": "guided",
+          "radius": 2,
+          "eta": 2.0
+        },
+        "dn": 0.6013001513231373,
+        "sx": 1.1314386644230083
+      },
+      "strong_temporal_scalar": {
+        "config": {
+          "family": "temporal_sum",
+          "radius": 4,
+          "eta": 0.25
+        },
+        "threshold": 1.505777528499158
+      },
+      "sum": {
+        "head": "scalar",
+        "scheme": "sum",
+        "beta": 0.25,
+        "threshold": 1.5115184084888151
+      },
+      "product": {
+        "head": "scalar",
+        "scheme": "product",
+        "beta": 0.25,
+        "threshold": 0.7166466840140826
+      },
+      "point_dual": {
+        "config": {
+          "family": "point_and",
+          "radius": 0,
+          "eta": 0.0
+        },
+        "dn": 0.6013001513231373,
+        "sx": 1.1293634793516016
+      },
+      "matched_temporal_scalar": {
+        "config": {
+          "family": "temporal_sum",
+          "radius": 2,
+          "eta": 2.0
+        },
+        "threshold": 3.205617270986435
+      }
+    },
+    "5/3": {
+      "strong_scalar": {
+        "head": "scalar",
+        "scheme": "sum",
+        "beta": 0.25,
+        "threshold": 1.6118340537076472
+      },
+      "loose_joint": {
+        "head": "scalar",
+        "scheme": "loose_joint",
+        "dn": 0.6013001513231373,
+        "sx": 1.2433049119002153
+      },
+      "window_dual": {
+        "config": {
+          "family": "window_and",
+          "radius": 2,
+          "eta": 0.0
+        },
+        "dn": 0.6013001513231373,
+        "sx": 1.2433049119002153
+      },
+      "window_guided": {
+        "config": {
+          "family": "window_and_guided",
+          "radius": 2,
+          "eta": 0.25
+        },
+        "dn": 0.6013001513231373,
+        "sx": 1.2433049119002153
+      },
+      "guided_only": {
+        "config": {
+          "family": "guided",
+          "radius": 2,
+          "eta": 0.25
+        },
+        "dn": 0.6013001513231373,
+        "sx": 1.2433049119002153
+      },
+      "strong_temporal_scalar": {
+        "config": {
+          "family": "temporal_sum",
+          "radius": 8,
+          "eta": 0.5
+        },
+        "threshold": 1.8437972136094536
+      },
+      "sum": {
+        "head": "scalar",
+        "scheme": "sum",
+        "beta": 0.25,
+        "threshold": 1.6118340537076472
+      },
+      "product": {
+        "head": "scalar",
+        "scheme": "product",
+        "beta": 0.5,
+        "threshold": 0.6736228832167557
+      },
+      "point_dual": {
+        "config": {
+          "family": "point_and",
+          "radius": 0,
+          "eta": 0.0
+        },
+        "dn": 0.6013001513231373,
+        "sx": 1.2433049119002153
+      },
+      "matched_temporal_scalar": {
+        "config": {
+          "family": "temporal_sum",
+          "radius": 2,
+          "eta": 0.25
+        },
+        "threshold": 1.609445289606753
+      }
+    },
+    "5/10": {
+      "strong_scalar": {
+        "head": "scalar",
+        "scheme": "product",
+        "beta": 2.0,
+        "threshold": 0.3955140802212784
+      },
+      "loose_joint": {
+        "head": "scalar",
+        "scheme": "loose_joint",
+        "dn": 0.6013001513231373,
+        "sx": 1.02328305297655
+      },
+      "window_dual": {
+        "config": {
+          "family": "window_and",
+          "radius": 2,
+          "eta": 0.0
+        },
+        "dn": 0.6013001513231373,
+        "sx": 1.021964976613624
+      },
+      "window_guided": {
+        "config": {
+          "family": "window_and_guided",
+          "radius": 2,
+          "eta": 2.0
+        },
+        "dn": 0.6013001513231373,
+        "sx": 1.021964976613624
+      },
+      "guided_only": {
+        "config": {
+          "family": "guided",
+          "radius": 2,
+          "eta": 2.0
+        },
+        "dn": 0.6013001513231373,
+        "sx": 1.02328305297655
+      },
+      "strong_temporal_scalar": {
+        "config": {
+          "family": "temporal_sum",
+          "radius": 2,
+          "eta": 2.0
+        },
+        "threshold": 3.036209157803705
+      },
+      "sum": {
+        "head": "scalar",
+        "scheme": "sum",
+        "beta": 2.0,
+        "threshold": 3.0566582424646778
+      },
+      "product": {
+        "head": "scalar",
+        "scheme": "product",
+        "beta": 2.0,
+        "threshold": 0.3955140802212784
+      },
+      "point_dual": {
+        "config": {
+          "family": "point_and",
+          "radius": 0,
+          "eta": 0.0
+        },
+        "dn": 0.6013001513231373,
+        "sx": 1.021964976613624
+      },
+      "matched_temporal_scalar": {
+        "config": {
+          "family": "temporal_sum",
+          "radius": 2,
+          "eta": 2.0
+        },
+        "threshold": 3.036209157803705
+      }
+    },
+    "10/5": {
+      "strong_scalar": {
+        "head": "scalar",
+        "scheme": "product",
+        "beta": 0.25,
+        "threshold": 0.7166466840140826
+      },
+      "loose_joint": {
+        "head": "scalar",
+        "scheme": "loose_joint",
+        "dn": 0.6013001513231373,
+        "sx": 1.1314386644230083
+      },
+      "window_dual": {
+        "config": {
+          "family": "window_and",
+          "radius": 2,
+          "eta": 0.0
+        },
+        "dn": 0.6013001513231373,
+        "sx": 1.1314386644230083
+      },
+      "window_guided": {
+        "config": {
+          "family": "window_and_guided",
+          "radius": 2,
+          "eta": 2.0
+        },
+        "dn": 0.6013001513231373,
+        "sx": 1.1314386644230083
+      },
+      "guided_only": {
+        "config": {
+          "family": "guided",
+          "radius": 2,
+          "eta": 2.0
+        },
+        "dn": 0.6013001513231373,
+        "sx": 1.1314386644230083
+      },
+      "strong_temporal_scalar": {
+        "config": {
+          "family": "temporal_sum",
+          "radius": 4,
+          "eta": 0.25
+        },
+        "threshold": 1.505777528499158
+      },
+      "sum": {
+        "head": "scalar",
+        "scheme": "sum",
+        "beta": 0.25,
+        "threshold": 1.5115184084888151
+      },
+      "product": {
+        "head": "scalar",
+        "scheme": "product",
+        "beta": 0.25,
+        "threshold": 0.7166466840140826
+      },
+      "point_dual": {
+        "config": {
+          "family": "point_and",
+          "radius": 0,
+          "eta": 0.0
+        },
+        "dn": 0.6013001513231373,
+        "sx": 1.1293634793516016
+      },
+      "matched_temporal_scalar": {
+        "config": {
+          "family": "temporal_sum",
+          "radius": 2,
+          "eta": 2.0
+        },
+        "threshold": 3.205617270986435
+      }
+    },
+    "1/10": {
+      "strong_scalar": {
+        "head": "scalar",
+        "scheme": "product",
+        "beta": 2.0,
+        "threshold": 0.3955140802212784
+      },
+      "loose_joint": {
+        "head": "scalar",
+        "scheme": "loose_joint",
+        "dn": 0.6013001513231373,
+        "sx": 1.1603338479541823
+      },
+      "window_dual": {
+        "config": {
+          "family": "window_and",
+          "radius": 2,
+          "eta": 0.0
+        },
+        "dn": 0.6013001513231373,
+        "sx": 1.1603338479541823
+      },
+      "window_guided": {
+        "config": {
+          "family": "window_and_guided",
+          "radius": 2,
+          "eta": 2.0
+        },
+        "dn": 0.6013001513231373,
+        "sx": 1.1603338479541823
+      },
+      "guided_only": {
+        "config": {
+          "family": "guided",
+          "radius": 2,
+          "eta": 2.0
+        },
+        "dn": 0.6013001513231373,
+        "sx": 1.1603338479541823
+      },
+      "strong_temporal_scalar": {
+        "config": {
+          "family": "temporal_sum",
+          "radius": 2,
+          "eta": 2.0
+        },
+        "threshold": 3.036209157803705
+      },
+      "sum": {
+        "head": "scalar",
+        "scheme": "sum",
+        "beta": 2.0,
+        "threshold": 3.0566582424646778
+      },
+      "product": {
+        "head": "scalar",
+        "scheme": "product",
+        "beta": 2.0,
+        "threshold": 0.3955140802212784
+      },
+      "point_dual": {
+        "config": {
+          "family": "point_and",
+          "radius": 0,
+          "eta": 0.0
+        },
+        "dn": 0.6013001513231373,
+        "sx": 1.1387751397499946
+      },
+      "matched_temporal_scalar": {
+        "config": {
+          "family": "temporal_sum",
+          "radius": 2,
+          "eta": 2.0
+        },
+        "threshold": 3.036209157803705
+      }
+    },
+    "10/1": {
+      "strong_scalar": {
+        "head": "scalar",
+        "scheme": "sum",
+        "beta": 0.25,
+        "threshold": 1.8439841848524225
+      },
+      "loose_joint": {
+        "head": "scalar",
+        "scheme": "loose_joint",
+        "dn": 0.6013001513231373,
+        "sx": 1.4615825675460834
+      },
+      "window_dual": {
+        "config": {
+          "family": "window_and",
+          "radius": 2,
+          "eta": 0.0
+        },
+        "dn": 0.6013001513231373,
+        "sx": 1.4615825675460834
+      },
+      "window_guided": {
+        "config": {
+          "family": "window_and_guided",
+          "radius": 2,
+          "eta": 0.25
+        },
+        "dn": 0.6013001513231373,
+        "sx": 1.4615825675460834
+      },
+      "guided_only": {
+        "config": {
+          "family": "guided",
+          "radius": 2,
+          "eta": 0.25
+        },
+        "dn": 0.6013001513231373,
+        "sx": 1.4615825675460834
+      },
+      "strong_temporal_scalar": {
+        "config": {
+          "family": "temporal_sum",
+          "radius": 0,
+          "eta": 4.0
+        },
+        "threshold": 5.363412759303118
+      },
+      "sum": {
+        "head": "scalar",
+        "scheme": "sum",
+        "beta": 0.25,
+        "threshold": 1.8439841848524225
+      },
+      "product": {
+        "head": "scalar",
+        "scheme": "product",
+        "beta": 0.25,
+        "threshold": 0.7680518625871593
+      },
+      "point_dual": {
+        "config": {
+          "family": "point_and",
+          "radius": 0,
+          "eta": 0.0
+        },
+        "dn": 0.6013001513231373,
+        "sx": 1.4615825675460834
+      },
+      "matched_temporal_scalar": {
+        "config": {
+          "family": "temporal_sum",
+          "radius": 2,
+          "eta": 0.25
+        },
+        "threshold": 1.8361210288872
+      }
+    }
+  }
+}

@@ -1,0 +1,14 @@
+method,cite_key,source,training,xd_ap,msad_auroc,ucf_auroc
+CLIP,clip,Zanella,---,17.83,---,53.16
+LLaVA-1.5,llava,Zanella,---,50.26,---,72.84
+LAVAD,lavad,original,---,62.01,---,80.28
+CMRL,cmrl,original,UCF,46.74,---,---
+MultiDomain,multidomain,original,Multiple,---,---,78.55
+OVVAD,ovvad,original,AIGC + UCF,63.74,---,---
+OVVAD,ovvad,original,AIGC + XD,---,---,82.42
+PEL,pel,Liu,UCF,43.53,79.82,---
+PEL,pel,Liu,XD,---,68.25,54.52
+VadCLIP,vadclip,Liu,UCF,58.29,88.09,---
+VadCLIP,vadclip,Liu,XD,---,88.48,80.16
+VadCLIP,vadclip,Liu,PreVAD,67.43,89.79,79.37
+LaGoVAD,lago,Liu,PreVAD,74.25,90.41,81.12

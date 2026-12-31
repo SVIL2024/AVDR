@@ -1,0 +1,8 @@
+-r requirements.txt
+torch>=2.6,<3
+lightning>=2.3.3,<3
+torchmetrics>=1.4,<2
+transformers>=4.43.3,<4.49
+safetensors>=0.4
+scipy>=1.10
+tqdm>=4.65

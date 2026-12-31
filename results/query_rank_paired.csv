@@ -1,0 +1,25 @@
+﻿split,contrast,delta_pp,ci_low,ci_high,draws
+xd,legacy_VA minus archived_clip,10.375275938189844,6.681143281365994,14.163135497100969,5000
+xd,semantic_raw_VA minus archived_clip,10.375275938189844,6.620724654613431,14.285714285714278,5000
+xd,dual_source_semantic minus archived_clip,0.0,0.0,0.0,5000
+xd,dual_source_semantic minus semantic_raw_VA,-10.375275938189844,-14.285714285714278,-6.6207246546134355,5000
+xd,dual_audio_source_semantic minus archived_clip,7.284768211920536,4.395470383275274,10.154612590256079,5000
+xd,dual_audio_source_semantic minus semantic_raw_VA,-3.0905077262693084,-5.399568034557234,-0.9110071223162473,5000
+xd,dual_va_joint_semantic minus archived_clip,10.375275938189844,6.620724654613431,14.285714285714278,5000
+xd,dual_va_joint_semantic minus semantic_raw_VA,0.0,0.0,0.0,5000
+msad,legacy_VA minus archived_clip,1.6806722689075642,-2.5210084033613427,5.882352941176471,5000
+msad,semantic_raw_VA minus archived_clip,1.6806722689075642,-2.5210084033613427,5.882352941176471,5000
+msad,dual_source_semantic minus archived_clip,0.0,0.0,0.0,5000
+msad,dual_source_semantic minus semantic_raw_VA,-1.6806722689075642,-5.882352941176471,2.5210084033613427,5000
+msad,dual_audio_source_semantic minus archived_clip,0.8403361344537785,-2.52100840336135,4.201680672268914,5000
+msad,dual_audio_source_semantic minus semantic_raw_VA,-0.8403361344537856,-2.52100840336135,0.0,5000
+msad,dual_va_joint_semantic minus archived_clip,1.6806722689075642,-2.5210084033613427,5.882352941176471,5000
+msad,dual_va_joint_semantic minus semantic_raw_VA,0.0,0.0,0.0,5000
+ucf,legacy_VA minus archived_clip,-0.7142857142857082,-2.142857142857146,0.0,5000
+ucf,semantic_raw_VA minus archived_clip,-0.7142857142857082,-2.142857142857146,0.0,5000
+ucf,dual_source_semantic minus archived_clip,0.0,0.0,0.0,5000
+ucf,dual_source_semantic minus semantic_raw_VA,0.7142857142857082,0.0,2.142857142857146,5000
+ucf,dual_audio_source_semantic minus archived_clip,0.0,-2.142857142857146,2.142857142857146,5000
+ucf,dual_audio_source_semantic minus semantic_raw_VA,0.7142857142857082,0.0,2.142857142857146,5000
+ucf,dual_va_joint_semantic minus archived_clip,-0.7142857142857082,-2.142857142857146,0.0,5000
+ucf,dual_va_joint_semantic minus semantic_raw_VA,0.0,0.0,0.0,5000

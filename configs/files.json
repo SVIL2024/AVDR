@@ -1,0 +1,140 @@
+[
+  {
+    "group": "models",
+    "name": "best_prevad.ckpt",
+    "sha256": "3d8b7f2f7677a719a62a64bedace322cb1b29f6f1cf887a0cb0740927f17da37",
+    "output": "models/shared/best_prevad.ckpt"
+  },
+  {
+    "group": "models",
+    "name": "best_xd.ckpt",
+    "sha256": "294ffd85ca3246c0f9c6a88ba8503cf3a2ee4963b7d66cdd202e5eeb2e31c86a",
+    "output": "models/target/best_xd.ckpt"
+  },
+  {
+    "group": "ablation",
+    "name": "best_xd.ckpt",
+    "sha256": "3572b4a41564573d76fd6675ec4a888adfd69006f4801dc30b50eba33f5d05b3",
+    "output": "models/temporal/best_xd.ckpt"
+  },
+  {
+    "group": "detection",
+    "name": "xd_point_predictions.npz",
+    "sha256": "7f4f0a2bc4b97f89ebed4d79e07f590e9abc7fd4a12dd89e4e04c433326a1909",
+    "output": "target/xd_point_predictions.npz"
+  },
+  {
+    "group": "models",
+    "name": "best_msad.ckpt",
+    "sha256": "d5d86b9fd3ba0b239a7758a3ef26db177c97c97a47257bc7a9ae78f305e9045f",
+    "output": "models/target/best_msad.ckpt"
+  },
+  {
+    "group": "ablation",
+    "name": "best_msad.ckpt",
+    "sha256": "165f62fb6f4ce11b5d69b4531525b03ee8ec9c428b210a280837b13ca3ff63cf",
+    "output": "models/temporal/best_msad.ckpt"
+  },
+  {
+    "group": "detection",
+    "name": "msad_point_predictions.npz",
+    "sha256": "8cedeb8ae47090edf122324e4d3ed6d7108e6d0ead7f0eda2dc84c3bc4108a06",
+    "output": "target/msad_point_predictions.npz"
+  },
+  {
+    "group": "models",
+    "name": "best_ucf.ckpt",
+    "sha256": "7a8b40eebd86f0bce33d3145cb0780d85654735b400d8293fdcb046e2125b025",
+    "output": "models/target/best_ucf.ckpt"
+  },
+  {
+    "group": "ablation",
+    "name": "best_ucf.ckpt",
+    "sha256": "cd09775f7a1d15a8fe16835e5dcc9f09afa83e0c0f721b0c1c232b225532647c",
+    "output": "models/temporal/best_ucf.ckpt"
+  },
+  {
+    "group": "detection",
+    "name": "ucf_point_predictions.npz",
+    "sha256": "38c749aa49dc3cb5c406d39d06c56ff9449e007a7bbd804fba8d5d195bd26c2d",
+    "output": "target/ucf_point_predictions.npz"
+  },
+  {
+    "group": "extra",
+    "name": "xd_scalar_full_points.npz",
+    "sha256": "4fa0afb1d8d7908d08ba33091e351c85ca6c670fce0e4ebc2906017efd1ba849",
+    "output": "shared/xd_scalar_full_points.npz"
+  },
+  {
+    "group": "extra",
+    "name": "msad_scalar_full_points.npz",
+    "sha256": "6644f610b5c9a64abcf349c67dd90ac5b5b4b5292830eac2f0716028407bf300",
+    "output": "shared/msad_scalar_full_points.npz"
+  },
+  {
+    "group": "extra",
+    "name": "ucf_scalar_full_points.npz",
+    "sha256": "14940449ce57a28a56fc98081e590185d947a62c42bd750a7f644160244c2187",
+    "output": "shared/ucf_scalar_full_points.npz"
+  },
+  {
+    "group": "alarms",
+    "name": "dev_native_evidence.npz",
+    "sha256": "d04f6fc0f88843688ab0a31406d6151562351ee06f2e3091ebac81940003332c",
+    "output": "native/dev_native_evidence.npz"
+  },
+  {
+    "group": "alarms",
+    "name": "xd_native_evidence.npz",
+    "sha256": "0476ef3406056a99572254c3bf24ca3d45cfcd4bb70ab7cd4610d19bc0622333",
+    "output": "native/xd_native_evidence.npz"
+  },
+  {
+    "group": "alarms",
+    "name": "msad_native_evidence.npz",
+    "sha256": "4790555b73844e4929fe8995f087fb78c341c2221128c1907133e2e55d97febe",
+    "output": "native/msad_native_evidence.npz"
+  },
+  {
+    "group": "alarms",
+    "name": "ucf_native_evidence.npz",
+    "sha256": "a194bb4d77d88dcc19907ed4b779ec6bf2bbf59268a1bf4d4dbd3dd96938e8b1",
+    "output": "native/ucf_native_evidence.npz"
+  },
+  {
+    "group": "bundle",
+    "output": "protocol/xd.npz",
+    "sha256": "023731392acb7b57118953f86169b8b4860a79a6c1e6f4534e3af85d4903bea2",
+    "name": "xd.npz"
+  },
+  {
+    "group": "bundle",
+    "output": "decisions/xd.npz",
+    "sha256": "bdc7c03842f2471d54e1575edb3d96a2edaa2af627b053c784cb57d061dd5bcf",
+    "name": "xd.npz"
+  },
+  {
+    "group": "bundle",
+    "output": "protocol/msad.npz",
+    "sha256": "2286d300b55b4cb4127d7784b4945778f536d284e6c0d49e9184f493b040ad1d",
+    "name": "msad.npz"
+  },
+  {
+    "group": "bundle",
+    "output": "decisions/msad.npz",
+    "sha256": "794eb58d40f95e9ca5baf54dd8652b9caedd5307ff839b9f96f360d2a78c98fb",
+    "name": "msad.npz"
+  },
+  {
+    "group": "bundle",
+    "output": "protocol/ucf.npz",
+    "sha256": "2bc447c5a5ae38877ef52ac204238d7c65f276587e9745c41aac156539bfd4f3",
+    "name": "ucf.npz"
+  },
+  {
+    "group": "bundle",
+    "output": "decisions/ucf.npz",
+    "sha256": "cea08479bc89bb484c3894af9f7d2092e4ff86f99d58ec4f428bd361611dfac3",
+    "name": "ucf.npz"
+  }
+]
