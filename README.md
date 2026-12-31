@@ -7,24 +7,7 @@ School of Computer Science and Artificial Intelligence, Bohai University
 
 AVDR addresses single-query alarms in offline video anomaly detection. It combines acoustic evidence with visual anomaly scores, rejects queries without temporally consistent evidence, and uses anomaly-guided localization for accepted queries. The alarm protocol evaluates ordinary and mismatched requests under separate false-alarm limits.
 
-```mermaid
-flowchart LR
-    V[Visual features] --> D[Visual anomaly detector]
-    A[Audio windows] --> C[CLAP acoustic contrast]
-    C --> G[Learned acoustic gain]
-    D --> S[Audio-visual anomaly scores]
-    G --> S
-    Q[Text query] --> M[Audio-visual query matching]
-    V --> M
-    A --> M
-    S --> T[Temporal support]
-    M --> T
-    S --> R[Dual rejection]
-    T --> R
-    P[PreVAD calibrated thresholds] --> R
-    R -->|Accept| L[Anomaly-guided localization]
-    R -->|Reject| N[No alarm]
-```
+![AVDR Framework](assets/framework.png)
 
 ## Results
 
