@@ -26,7 +26,16 @@ def require(condition, msg):
 def checked(root, key):
     f = root/key
     require(f.is_file(), 'Missing '+str(f))
-    require(digest(f) == HASHES[key], 'Wrong SHA-256 for '+key)
+    if digest(f) != HASHES[key]:
+        if key.startswith("protocol/"):
+            # Zip compression metadata can differ across NumPy/zlib builds; every
+            # dtype, shape and array byte must still match the archived content.
+            from preparation.protocol import validate_arrays
+            with np.load(f,allow_pickle=False) as z:
+                validate_arrays(Path(key).stem,dict(z))
+            print("PASS exact protocol array hashes (different ZIP serialization)",key,flush=True)
+        else:
+            raise ValueError('Wrong SHA-256 for '+key)
     return f
 
 

@@ -6,7 +6,7 @@ import numpy as np
 from sklearn.metrics import roc_auc_score, average_precision_score
 
 from avdr.model import GAIN, K, decision, smooth
-from detection_ci import metric_by_draw
+from tools.detection_ci import metric_by_draw
 from verify import trial_flags, roster, checked, vector_scores
 from weights import grid
 

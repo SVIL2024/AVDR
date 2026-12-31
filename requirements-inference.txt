@@ -6,3 +6,7 @@ transformers>=4.43.3,<4.49
 safetensors>=0.4
 scipy>=1.10
 tqdm>=4.65
+ftfy>=6.1,<7
+regex>=2023.0
+Pillow>=9.0
+huggingface-hub>=0.23.2,<1

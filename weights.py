@@ -27,10 +27,23 @@ def unit(a):
     return a / np.maximum(np.linalg.norm(a,axis=-1,keepdims=True),1e-12)
 
 
-def audio_index(pilot,s):
+def audio_index(pilot,s,artifacts=None):
     base=pilot/('ucf_audio_full_out' if s=='ucf' else 'audio_full_out')
     meta=json.loads((base/'full_protocol.json').read_text(encoding='utf-8-sig'))
-    require(meta['model_sha256']==ACOUSTIC['model_sha256'] and float(meta['silence_dbfs'])==-50,'Wrong CLAP protocol')
+    require(float(meta['silence_dbfs'])==-50,'Wrong silence rule')
+    for field,value in [('sample_rate',48000),('embedding_dim',512),('first_frame_index',4),('stride_frames',8),
+                        ('window_seconds',2.),('hop_seconds',1.),('silence_window_seconds',.25)]:
+        if field in meta:
+            require(meta[field]==value,'Wrong audio geometry '+field)
+    if meta['model_sha256']!=ACOUSTIC['model_sha256']:
+        from preparation.encoders import CLAP_REF,CLAP_META,hashes
+        require(meta.get('model_origin')=='official_full_clap' and
+                meta.get('source_revision')==CLAP_META['revision'] and
+                meta['model_sha256'].get('pytorch_model.bin')==CLAP_REF['source_weights_sha256'],
+                'Wrong CLAP protocol')
+        root=(artifacts or pilot.parent)/'encoders/clap_full'
+        require(hashes(root,('config.json','preprocessor_config.json','pytorch_model.bin'))==meta['model_sha256'],
+                'Official CLAP source files differ from extraction manifest')
     with (base/'full_alignment.csv').open(encoding='utf-8-sig',newline='') as f:
         rows=[r for r in csv.DictReader(f) if r['dataset']==s]
     lookup={key(r['video_id']):r for r in rows}
@@ -54,7 +67,7 @@ def grid(vfile,afile,vid,n,eligible):
 
 
 def inputs(args,s,p):
-    base,byid=audio_index(args.audio,s)
+    base,byid=audio_index(args.audio,s,args.artifacts)
     require(set(byid)==set(p['video_ids']), 'Audio inventory differs on '+s)
     lengths=np.diff(p['snippet_offsets'])
     for i,vid in enumerate(p['video_ids']):
@@ -148,7 +161,12 @@ def full(args,s,p,model):
             if args.action=='smoke':
                 return {'first_video_points':len(v)}
             if (i+1)%100==0: print(s,'detection',i+1,flush=True)
-    return measure(s,p['temporal_labels'],{k:np.concatenate(q) for k,q in parts.items()},tolerance=.005)
+    signals={k:np.concatenate(q) for k,q in parts.items()}
+    metrics=measure(s,p['temporal_labels'],signals,tolerance=.005)
+    if getattr(args,'detection_ci',False):
+        from tools.detection_ci import calculate_scores
+        return dict(scores=metrics,paired=calculate_scores(s,p,signals,strict=False))
+    return metrics
 
 
 def vectors(args,s):
@@ -209,6 +227,7 @@ def main():
     parser.add_argument('--splits',nargs='+',choices=SPLITS,default=list(SPLITS))
     parser.add_argument('--ablation',action='store_true')
     parser.add_argument('--all-budgets',action='store_true')
+    parser.add_argument('--detection-ci',action='store_true',help='Also calculate 5,000 fresh video/group-paired detection intervals')
     parser.add_argument('--report',type=Path)
     a=parser.parse_args()
     a.audio=a.audio or a.artifacts/'audio'
@@ -217,8 +236,12 @@ def main():
     tasks=['full','alarms'] if a.task=='both' else [a.task]
     output={'mode':a.action,'tasks':tasks,'device':a.device,'passed':False,'runs':{}}
     try:
-        for name,sha in TEXT.items():
-            require(digest(a.text/name)==sha,'Unexpected offline CLIP text file '+name)
+        from preparation.encoders import exact,check_rebuilt_text
+        if not exact(a.text,TEXT):
+            check_rebuilt_text(a.text,a.artifacts)
+            output['text_snapshot']='rebuilt from verified OpenAI CLIP tensors'
+        else:
+            output['text_snapshot']='exact archived export' 
         if a.action!='check':
             os.environ['HF_HUB_OFFLINE']='1'
             os.environ['TRANSFORMERS_OFFLINE']='1'
